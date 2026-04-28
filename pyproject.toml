@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chess-crush-repertoire"
+version = "0.1.0"
+description = "Opening repertoire builder for the ChessCrush iOS app"
+requires-python = ">=3.11"
+dependencies = [
+    "chess>=1.10",
+    "requests>=2.28",
+]
+
+[project.scripts]
+build-repertoire = "repertoire.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["repertoire"]
