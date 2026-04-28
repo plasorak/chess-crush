@@ -1,0 +1,506 @@
+{
+  "name": "London",
+  "createdAt": "2026-04-27T22:29:34Z",
+  "roots": [
+    {
+      "uci": "d2d4",
+      "san": "d4",
+      "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+      "isWhiteMove": true,
+      "masterWhiteWins": 42,
+      "masterDraws": 33,
+      "masterBlackWins": 25,
+      "children": [
+        {
+          "uci": "d7d5",
+          "san": "d5",
+          "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+          "isWhiteMove": false,
+          "masterWhiteWins": 12352,
+          "masterDraws": 9705,
+          "masterBlackWins": 7352,
+          "children": [
+            {
+              "uci": "g1f3",
+              "san": "Nf3",
+              "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+              "isWhiteMove": true,
+              "masterWhiteWins": 42,
+              "masterDraws": 33,
+              "masterBlackWins": 25,
+              "children": [
+                {
+                  "uci": "g8f6",
+                  "san": "Nf6",
+                  "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 42,
+                  "masterDraws": 35,
+                  "masterBlackWins": 23,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 42,
+                      "masterDraws": 35,
+                      "masterBlackWins": 23,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "e7e6",
+                  "san": "e6",
+                  "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 40,
+                  "masterDraws": 38,
+                  "masterBlackWins": 22,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 40,
+                      "masterDraws": 38,
+                      "masterBlackWins": 22,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "c8f5",
+                  "san": "Bf5",
+                  "fen": "rn1qkbnr/ppp1pppp/8/3p1b2/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 44,
+                  "masterDraws": 33,
+                  "masterBlackWins": 23,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rn1qkbnr/ppp1pppp/8/3p1b2/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 44,
+                      "masterDraws": 33,
+                      "masterBlackWins": 23,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "c7c5",
+                  "san": "c5",
+                  "fen": "rnbqkbnr/pp2pppp/8/2pp4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 43,
+                  "masterDraws": 32,
+                  "masterBlackWins": 25,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkbnr/pp2pppp/8/2pp4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 43,
+                      "masterDraws": 32,
+                      "masterBlackWins": 25,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "b8c6",
+                  "san": "Nc6",
+                  "fen": "r1bqkbnr/ppp1pppp/2n5/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 45,
+                  "masterDraws": 30,
+                  "masterBlackWins": 25,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "r1bqkbnr/ppp1pppp/2n5/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 45,
+                      "masterDraws": 30,
+                      "masterBlackWins": 25,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uci": "g8f6",
+          "san": "Nf6",
+          "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 1 2",
+          "isWhiteMove": false,
+          "masterWhiteWins": 9882,
+          "masterDraws": 7764,
+          "masterBlackWins": 5882,
+          "children": [
+            {
+              "uci": "g1f3",
+              "san": "Nf3",
+              "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 2 2",
+              "isWhiteMove": true,
+              "masterWhiteWins": 42,
+              "masterDraws": 33,
+              "masterBlackWins": 25,
+              "children": [
+                {
+                  "uci": "d7d5",
+                  "san": "d5",
+                  "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 42,
+                  "masterDraws": 35,
+                  "masterBlackWins": 23,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 42,
+                      "masterDraws": 35,
+                      "masterBlackWins": 23,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "g7g6",
+                  "san": "g6",
+                  "fen": "rnbqkb1r/pppppp1p/5np1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 41,
+                  "masterDraws": 31,
+                  "masterBlackWins": 28,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/pppppp1p/5np1/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 41,
+                      "masterDraws": 31,
+                      "masterBlackWins": 28,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "e7e6",
+                  "san": "e6",
+                  "fen": "rnbqkb1r/pppp1ppp/4pn2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 41,
+                  "masterDraws": 36,
+                  "masterBlackWins": 23,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/pppp1ppp/4pn2/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 41,
+                      "masterDraws": 36,
+                      "masterBlackWins": 23,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "c7c5",
+                  "san": "c5",
+                  "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 43,
+                  "masterDraws": 30,
+                  "masterBlackWins": 27,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 43,
+                      "masterDraws": 30,
+                      "masterBlackWins": 27,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uci": "e7e6",
+          "san": "e6",
+          "fen": "rnbqkbnr/pppp1ppp/4p3/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+          "isWhiteMove": false,
+          "masterWhiteWins": 4941,
+          "masterDraws": 3882,
+          "masterBlackWins": 2941,
+          "children": [
+            {
+              "uci": "g1f3",
+              "san": "Nf3",
+              "fen": "rnbqkbnr/pppp1ppp/4p3/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+              "isWhiteMove": true,
+              "masterWhiteWins": 42,
+              "masterDraws": 33,
+              "masterBlackWins": 25,
+              "children": [
+                {
+                  "uci": "d7d5",
+                  "san": "d5",
+                  "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 40,
+                  "masterDraws": 37,
+                  "masterBlackWins": 23,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 40,
+                      "masterDraws": 37,
+                      "masterBlackWins": 23,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "g8f6",
+                  "san": "Nf6",
+                  "fen": "rnbqkb1r/pppp1ppp/4pn2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 41,
+                  "masterDraws": 35,
+                  "masterBlackWins": 24,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/pppp1ppp/4pn2/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 41,
+                      "masterDraws": 35,
+                      "masterBlackWins": 24,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uci": "f7f5",
+          "san": "f5",
+          "fen": "rnbqkbnr/ppppp1pp/8/5p2/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+          "isWhiteMove": false,
+          "masterWhiteWins": 4941,
+          "masterDraws": 3882,
+          "masterBlackWins": 2941,
+          "children": [
+            {
+              "uci": "g1f3",
+              "san": "Nf3",
+              "fen": "rnbqkbnr/ppppp1pp/8/5p2/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+              "isWhiteMove": true,
+              "masterWhiteWins": 42,
+              "masterDraws": 33,
+              "masterBlackWins": 25,
+              "children": [
+                {
+                  "uci": "g8f6",
+                  "san": "Nf6",
+                  "fen": "rnbqkb1r/ppppp1pp/5n2/5p2/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 44,
+                  "masterDraws": 29,
+                  "masterBlackWins": 27,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/ppppp1pp/5n2/5p2/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 44,
+                      "masterDraws": 29,
+                      "masterBlackWins": 27,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "d7d6",
+                  "san": "d6",
+                  "fen": "rnbqkbnr/ppp1p1pp/3p4/5p2/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 46,
+                  "masterDraws": 27,
+                  "masterBlackWins": 27,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkbnr/ppp1p1pp/3p4/5p2/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 46,
+                      "masterDraws": 27,
+                      "masterBlackWins": 27,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uci": "c7c5",
+          "san": "c5",
+          "fen": "rnbqkbnr/pp1ppppp/8/2p5/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+          "isWhiteMove": false,
+          "masterWhiteWins": 4941,
+          "masterDraws": 3882,
+          "masterBlackWins": 2941,
+          "children": [
+            {
+              "uci": "g1f3",
+              "san": "Nf3",
+              "fen": "rnbqkbnr/pp1ppppp/8/2p5/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+              "isWhiteMove": true,
+              "masterWhiteWins": 42,
+              "masterDraws": 33,
+              "masterBlackWins": 25,
+              "children": [
+                {
+                  "uci": "g8f6",
+                  "san": "Nf6",
+                  "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 43,
+                  "masterDraws": 31,
+                  "masterBlackWins": 26,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/pp1ppppp/5n2/2p5/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 43,
+                      "masterDraws": 31,
+                      "masterBlackWins": 26,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "d7d5",
+                  "san": "d5",
+                  "fen": "rnbqkbnr/pp2pppp/8/2pp4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 44,
+                  "masterDraws": 32,
+                  "masterBlackWins": 24,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkbnr/pp2pppp/8/2pp4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 44,
+                      "masterDraws": 32,
+                      "masterBlackWins": 24,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uci": "g7g6",
+          "san": "g6",
+          "fen": "rnbqkbnr/pppppp1p/6p1/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+          "isWhiteMove": false,
+          "masterWhiteWins": 4941,
+          "masterDraws": 3882,
+          "masterBlackWins": 2941,
+          "children": [
+            {
+              "uci": "g1f3",
+              "san": "Nf3",
+              "fen": "rnbqkbnr/pppppp1p/6p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq - 1 2",
+              "isWhiteMove": true,
+              "masterWhiteWins": 42,
+              "masterDraws": 33,
+              "masterBlackWins": 25,
+              "children": [
+                {
+                  "uci": "g8f6",
+                  "san": "Nf6",
+                  "fen": "rnbqkb1r/pppppp1p/5np1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 2 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 41,
+                  "masterDraws": 31,
+                  "masterBlackWins": 28,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkb1r/pppppp1p/5np1/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 3 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 41,
+                      "masterDraws": 31,
+                      "masterBlackWins": 28,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "uci": "d7d5",
+                  "san": "d5",
+                  "fen": "rnbqkbnr/ppp1pp1p/6p1/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+                  "isWhiteMove": false,
+                  "masterWhiteWins": 42,
+                  "masterDraws": 33,
+                  "masterBlackWins": 25,
+                  "children": [
+                    {
+                      "uci": "c1f4",
+                      "san": "Bf4",
+                      "fen": "rnbqkbnr/ppp1pp1p/6p1/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq - 1 3",
+                      "isWhiteMove": true,
+                      "masterWhiteWins": 42,
+                      "masterDraws": 33,
+                      "masterBlackWins": 25,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

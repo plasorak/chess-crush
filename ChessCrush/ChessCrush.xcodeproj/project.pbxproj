@@ -1,0 +1,380 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001000000000000001A /* ChessCrushApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000001B /* ChessCrushApp.swift */; };
+		AA000001000000000000002A /* ChessBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000002B /* ChessBoardView.swift */; };
+		AA000001000000000000003A /* ChessGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000003B /* ChessGame.swift */; };
+		AA000001000000000000003C /* ChessGame+FEN.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000003D /* ChessGame+FEN.swift */; };
+		AA000001000000000000003E /* ChessGame+UCIMove.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000003F /* ChessGame+UCIMove.swift */; };
+		AA000001000000000000004A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000004B /* Assets.xcassets */; };
+		AA000001000000000000007A /* london_repertoire.json in Resources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000007B /* london_repertoire.json */; };
+		AA000001000000000000005C /* LichessExplorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000005D /* LichessExplorer.swift */; };
+		AA000001000000000000005E /* Repertoire.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000005F /* Repertoire.swift */; };
+		AA000001000000000000006A /* RepertoireBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000006B /* RepertoireBuilder.swift */; };
+		AA000001000000000000008A /* PGNParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000008B /* PGNParser.swift */; };
+		AA000001000000000000009A /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000009B /* PracticeView.swift */; };
+		AA00000100000000000000AA /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000100000000000000AB /* MenuView.swift */; };
+		AA00000100000000000000CA /* london_repertoire.pgn in Resources */ = {isa = PBXBuildFile; fileRef = AA00000100000000000000CB /* london_repertoire.pgn */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA000001000000000000001B /* ChessCrushApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChessCrushApp.swift; sourceTree = "<group>"; };
+		AA000001000000000000002B /* ChessBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChessBoardView.swift; sourceTree = "<group>"; };
+		AA000001000000000000003B /* ChessGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChessGame.swift; sourceTree = "<group>"; };
+		AA000001000000000000003D /* ChessGame+FEN.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ChessGame+FEN.swift"; sourceTree = "<group>"; };
+		AA000001000000000000003F /* ChessGame+UCIMove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ChessGame+UCIMove.swift"; sourceTree = "<group>"; };
+		AA000001000000000000004B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA000001000000000000005B /* ChessCrush.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChessCrush.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000001000000000000005D /* LichessExplorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LichessExplorer.swift; sourceTree = "<group>"; };
+		AA000001000000000000005F /* Repertoire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repertoire.swift; sourceTree = "<group>"; };
+		AA000001000000000000006B /* RepertoireBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepertoireBuilder.swift; sourceTree = "<group>"; };
+		AA000001000000000000007B /* london_repertoire.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = london_repertoire.json; sourceTree = "<group>"; };
+		AA000001000000000000008B /* PGNParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PGNParser.swift; sourceTree = "<group>"; };
+		AA000001000000000000009B /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
+		AA00000100000000000000AB /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		AA00000100000000000000CB /* london_repertoire.pgn */ = {isa = PBXFileReference; lastKnownFileType = text; path = london_repertoire.pgn; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA00000100000000000000FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA00000100000000000000DD /* ChessCrush */ = {
+			isa = PBXGroup;
+			children = (
+				AA000001000000000000001B /* ChessCrushApp.swift */,
+				AA000001000000000000002B /* ChessBoardView.swift */,
+				AA000001000000000000003B /* ChessGame.swift */,
+				AA000001000000000000003D /* ChessGame+FEN.swift */,
+				AA000001000000000000003F /* ChessGame+UCIMove.swift */,
+				AA000001000000000000005D /* LichessExplorer.swift */,
+				AA000001000000000000005F /* Repertoire.swift */,
+				AA000001000000000000006B /* RepertoireBuilder.swift */,
+				AA000001000000000000008B /* PGNParser.swift */,
+				AA000001000000000000009B /* PracticeView.swift */,
+				AA00000100000000000000AB /* MenuView.swift */,
+				AA000001000000000000007B /* london_repertoire.json */,
+				AA00000100000000000000CB /* london_repertoire.pgn */,
+				AA000001000000000000004B /* Assets.xcassets */,
+			);
+			path = ChessCrush;
+			sourceTree = "<group>";
+		};
+		AA00000100000000000000EE = {
+			isa = PBXGroup;
+			children = (
+				AA00000100000000000000DD /* ChessCrush */,
+				AA00000100000000000000FF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA00000100000000000000FF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000001000000000000005B /* ChessCrush.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA00000100000000000000CC /* ChessCrush */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA00000100000000000000C1 /* Build configuration list for PBXNativeTarget "ChessCrush" */;
+			buildPhases = (
+				AA00000100000000000000FA /* Sources */,
+				AA00000100000000000000FB /* Frameworks */,
+				AA00000100000000000000FC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChessCrush;
+			productName = ChessCrush;
+			productReference = AA000001000000000000005B /* ChessCrush.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA00000100000000000000BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					AA00000100000000000000CC = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AA00000100000000000000B1 /* Build configuration list for PBXProject "ChessCrush" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA00000100000000000000EE;
+			productRefGroup = AA00000100000000000000FF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA00000100000000000000CC /* ChessCrush */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA00000100000000000000FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001000000000000004A /* Assets.xcassets in Resources */,
+				AA000001000000000000007A /* london_repertoire.json in Resources */,
+				AA00000100000000000000CA /* london_repertoire.pgn in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA00000100000000000000FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001000000000000001A /* ChessCrushApp.swift in Sources */,
+				AA000001000000000000002A /* ChessBoardView.swift in Sources */,
+				AA000001000000000000003A /* ChessGame.swift in Sources */,
+				AA000001000000000000003C /* ChessGame+FEN.swift in Sources */,
+				AA000001000000000000003E /* ChessGame+UCIMove.swift in Sources */,
+				AA000001000000000000005C /* LichessExplorer.swift in Sources */,
+				AA000001000000000000005E /* Repertoire.swift in Sources */,
+				AA000001000000000000006A /* RepertoireBuilder.swift in Sources */,
+				AA000001000000000000008A /* PGNParser.swift in Sources */,
+				AA000001000000000000009A /* PracticeView.swift in Sources */,
+				AA00000100000000000000AA /* MenuView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA00000100000000000000A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA00000100000000000000A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA00000100000000000000A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 3ZUHYFKRAH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.ChessCrush;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA00000100000000000000A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 3ZUHYFKRAH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.ChessCrush;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA00000100000000000000B1 /* Build configuration list for PBXProject "ChessCrush" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA00000100000000000000A1 /* Debug */,
+				AA00000100000000000000A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA00000100000000000000C1 /* Build configuration list for PBXNativeTarget "ChessCrush" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA00000100000000000000A3 /* Debug */,
+				AA00000100000000000000A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA00000100000000000000BB /* Project object */;
+}
