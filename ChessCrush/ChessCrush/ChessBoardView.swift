@@ -147,30 +147,12 @@ struct ChessBoardView: View {
     }
 
     private var boardGrid: some View {
-        GeometryReader { geo in
-            let size = min(geo.size.width, geo.size.height)
-            let sq   = size / 8
-
-            VStack(spacing: 0) {
-                ForEach(0..<8, id: \.self) { row in
-                    HStack(spacing: 0) {
-                        ForEach(0..<8, id: \.self) { col in
-                            let pos = Position(row: row, col: col)
-                            SquareView(
-                                piece: game.board[row][col],
-                                isLight: (row + col) % 2 == 0,
-                                isSelected: game.isSelected(pos),
-                                isAvailable: game.isAvailable(pos)
-                            ) { game.tap(at: pos) }
-                            .frame(width: sq, height: sq)
-                        }
-                    }
-                }
-            }
-            .frame(width: size, height: size)
-            .border(Color.brown.opacity(0.8), width: 2)
-            .position(x: geo.size.width / 2, y: geo.size.height / 2)
-        }
+        BoardGridView(
+            board: game.board,
+            isSelected: { game.isSelected($0) },
+            isAvailable: { game.isAvailable($0) },
+            onTap:       { game.tap(at: $0) }
+        )
     }
 
     @ViewBuilder
@@ -189,6 +171,41 @@ struct ChessBoardView: View {
         }
         .padding(.horizontal)
         .animation(.easeInOut(duration: 0.2), value: isActive)
+    }
+}
+
+// Shared board grid used by ChessBoardView, PracticeView, and DrillView.
+struct BoardGridView: View {
+    let board: [[ChessPiece?]]
+    let isSelected: (Position) -> Bool
+    let isAvailable: (Position) -> Bool
+    let onTap: (Position) -> Void
+
+    var body: some View {
+        GeometryReader { geo in
+            let size = min(geo.size.width, geo.size.height)
+            let sq   = size / 8
+
+            VStack(spacing: 0) {
+                ForEach(0..<8, id: \.self) { row in
+                    HStack(spacing: 0) {
+                        ForEach(0..<8, id: \.self) { col in
+                            let pos = Position(row: row, col: col)
+                            SquareView(
+                                piece: board[row][col],
+                                isLight: (row + col) % 2 == 0,
+                                isSelected: isSelected(pos),
+                                isAvailable: isAvailable(pos)
+                            ) { onTap(pos) }
+                            .frame(width: sq, height: sq)
+                        }
+                    }
+                }
+            }
+            .frame(width: size, height: size)
+            .border(Color.brown.opacity(0.8), width: 2)
+            .position(x: geo.size.width / 2, y: geo.size.height / 2)
+        }
     }
 }
 

@@ -21,6 +21,7 @@
 		AA000001000000000000009A /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000009B /* PracticeView.swift */; };
 		AA00000100000000000000AA /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000100000000000000AB /* MenuView.swift */; };
 		AA00000100000000000000CA /* london_repertoire.pgn in Resources */ = {isa = PBXBuildFile; fileRef = AA00000100000000000000CB /* london_repertoire.pgn */; };
+		AA00000100000000000000DA /* DrillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000100000000000000DB /* DrillView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -39,6 +40,7 @@
 		AA000001000000000000009B /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
 		AA00000100000000000000AB /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
 		AA00000100000000000000CB /* london_repertoire.pgn */ = {isa = PBXFileReference; lastKnownFileType = text; path = london_repertoire.pgn; sourceTree = "<group>"; };
+		AA00000100000000000000DB /* DrillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,6 +68,7 @@
 				AA000001000000000000008B /* PGNParser.swift */,
 				AA000001000000000000009B /* PracticeView.swift */,
 				AA00000100000000000000AB /* MenuView.swift */,
+				AA00000100000000000000DB /* DrillView.swift */,
 				AA000001000000000000007B /* london_repertoire.json */,
 				AA00000100000000000000CB /* london_repertoire.pgn */,
 				AA000001000000000000004B /* Assets.xcassets */,
@@ -171,6 +174,7 @@
 				AA000001000000000000008A /* PGNParser.swift in Sources */,
 				AA000001000000000000009A /* PracticeView.swift in Sources */,
 				AA00000100000000000000AA /* MenuView.swift in Sources */,
+				AA00000100000000000000DA /* DrillView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -6,50 +6,66 @@ struct MenuView: View {
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 40) {
-                VStack(spacing: 8) {
-                    Text("ChessCrush")
-                        .font(.largeTitle.bold())
-                    Text("Learn your openings")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                }
-
-                VStack(spacing: 16) {
+            List {
+                Section("Free Play") {
                     NavigationLink {
                         ChessBoardView()
                             .navigationTitle("Free Play")
                             .navigationBarTitleDisplayMode(.inline)
                     } label: {
-                        Label("Free Play", systemImage: "person.2.fill")
-                            .frame(maxWidth: .infinity)
+                        Label("2 Players", systemImage: "person.2.fill")
                     }
-                    .buttonStyle(.borderedProminent)
-                    .tint(.brown)
+                }
 
-                    NavigationLink {
-                        PracticeView(roots: roots)
-                            .navigationTitle("London System")
+                Section("London System — Play") {
+                    repertoireLink(title: "I play White", icon: "crown.fill") {
+                        PracticeView(roots: roots, playerColor: .white)
+                            .navigationTitle("London: Play White")
                             .navigationBarTitleDisplayMode(.inline)
-                    } label: {
-                        Label("Practice London", systemImage: "graduationcap.fill")
-                            .frame(maxWidth: .infinity)
                     }
-                    .buttonStyle(.borderedProminent)
-                    .disabled(roots.isEmpty)
+                    repertoireLink(title: "I play Black", icon: "shield.fill") {
+                        PracticeView(roots: roots, playerColor: .black)
+                            .navigationTitle("London: Play Black")
+                            .navigationBarTitleDisplayMode(.inline)
+                    }
+                }
 
-                    if loadError {
-                        Text("Could not load repertoire.")
-                            .font(.caption)
+                Section("London System — Drill") {
+                    repertoireLink(title: "Quiz as White", icon: "bolt.fill") {
+                        DrillView(roots: roots, drillColor: .white)
+                            .navigationTitle("Drill: White")
+                            .navigationBarTitleDisplayMode(.inline)
+                    }
+                    repertoireLink(title: "Quiz as Black", icon: "bolt.fill") {
+                        DrillView(roots: roots, drillColor: .black)
+                            .navigationTitle("Drill: Black")
+                            .navigationBarTitleDisplayMode(.inline)
+                    }
+                }
+
+                if loadError {
+                    Section {
+                        Label("Could not load repertoire file.", systemImage: "exclamationmark.triangle.fill")
                             .foregroundStyle(.red)
                     }
                 }
-                .padding(.horizontal, 40)
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .background(Color(uiColor: .systemGroupedBackground).ignoresSafeArea())
+            .navigationTitle("ChessCrush")
             .task { loadRepertoire() }
         }
+    }
+
+    // Helper to build a NavigationLink that is disabled until the PGN is loaded.
+    @ViewBuilder
+    private func repertoireLink<D: View>(
+        title: String,
+        icon: String,
+        @ViewBuilder destination: () -> D
+    ) -> some View {
+        NavigationLink(destination: destination) {
+            Label(title, systemImage: icon)
+        }
+        .disabled(roots.isEmpty)
     }
 
     private func loadRepertoire() {

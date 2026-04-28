@@ -4,11 +4,12 @@ import Combine
 // MARK: - Session model
 
 class PracticeSession: ObservableObject {
+    let playerColor: PieceColor
     let game = ChessGame()
     @Published var currentNodes: [RepertoireNode]
     @Published var selectedPos: Position?
     @Published var availableMoves: [Position] = []
-    @Published var feedback = "Your move (White)"
+    @Published var feedback = ""
     @Published var isComplete = false
     @Published var isAutoPlaying = false
 
@@ -16,25 +17,40 @@ class PracticeSession: ObservableObject {
     private var gameSink: AnyCancellable?
     private var autoPlayTask: Task<Void, Never>?
 
-    init(roots: [RepertoireNode]) {
+    init(roots: [RepertoireNode], playerColor: PieceColor) {
+        self.playerColor = playerColor
         self.roots = roots
         self.currentNodes = roots
         gameSink = game.objectWillChange.sink { [weak self] _ in
             self?.objectWillChange.send()
         }
+        // If the user plays Black, the computer (White) opens first.
+        if playerColor == .black && currentNodes.first?.isWhiteMove == true {
+            autoPlayComputer()
+        } else {
+            feedback = "Your move (\(playerColor == .white ? "White" : "Black"))"
+        }
     }
 
-    var isUserTurn: Bool { currentNodes.first?.isWhiteMove == true && !isAutoPlaying && !isComplete }
+    // MARK: Turn logic
+
+    var isUserTurn: Bool {
+        guard let first = currentNodes.first else { return false }
+        let nodeIsWhite = first.isWhiteMove
+        let userIsWhite = playerColor == .white
+        return nodeIsWhite == userIsWhite && !isAutoPlaying && !isComplete
+    }
 
     // MARK: Tap handling
 
     func tap(at pos: Position) {
         guard isUserTurn else { return }
+        let userColor = playerColor
 
         if let sel = selectedPos {
             if availableMoves.contains(pos) {
                 attemptMove(from: sel, to: pos)
-            } else if game.board[pos.row][pos.col]?.color == .white {
+            } else if game.board[pos.row][pos.col]?.color == userColor {
                 selectedPos = pos
                 availableMoves = game.legalMoves(from: pos)
             } else {
@@ -42,7 +58,7 @@ class PracticeSession: ObservableObject {
                 availableMoves = []
             }
         } else {
-            guard game.board[pos.row][pos.col]?.color == .white else { return }
+            guard game.board[pos.row][pos.col]?.color == userColor else { return }
             selectedPos = pos
             availableMoves = game.legalMoves(from: pos)
         }
@@ -70,31 +86,34 @@ class PracticeSession: ObservableObject {
             return
         }
 
-        if currentNodes.first?.isWhiteMove == false {
-            autoPlayBlack()
+        let nextIsWhite = currentNodes.first?.isWhiteMove ?? false
+        let userIsWhite = playerColor == .white
+        if nextIsWhite != userIsWhite {
+            autoPlayComputer()
         } else {
-            feedback = "Your move (White)"
+            feedback = "Your move (\(playerColor == .white ? "White" : "Black"))"
         }
     }
 
-    private func autoPlayBlack() {
+    private func autoPlayComputer() {
         isAutoPlaying = true
-        guard let black = currentNodes.randomElement() else { isAutoPlaying = false; return }
-        feedback = "Black is thinking…"
+        guard let move = currentNodes.randomElement() else { isAutoPlaying = false; return }
+        let computerName = playerColor == .white ? "Black" : "White"
+        feedback = "\(computerName) is thinking…"
 
         autoPlayTask = Task { @MainActor in
             try? await Task.sleep(nanoseconds: 700_000_000)
             guard !Task.isCancelled else { return }
 
-            self.game.applyUCIMove(black.uci)
-            self.currentNodes = black.children
+            self.game.applyUCIMove(move.uci)
+            self.currentNodes = move.children
             self.isAutoPlaying = false
 
             if self.currentNodes.isEmpty {
                 self.isComplete = true
                 self.feedback = "Line complete! Well done!"
             } else {
-                self.feedback = "Black played \(black.san). Your move."
+                self.feedback = "\(computerName) played \(move.san). Your move."
             }
         }
     }
@@ -110,7 +129,12 @@ class PracticeSession: ObservableObject {
         availableMoves = []
         isComplete = false
         isAutoPlaying = false
-        feedback = "Your move (White)"
+
+        if playerColor == .black && currentNodes.first?.isWhiteMove == true {
+            autoPlayComputer()
+        } else {
+            feedback = "Your move (\(playerColor == .white ? "White" : "Black"))"
+        }
     }
 
     private func posAlg(_ p: Position) -> String {
@@ -125,8 +149,8 @@ class PracticeSession: ObservableObject {
 struct PracticeView: View {
     @StateObject private var session: PracticeSession
 
-    init(roots: [RepertoireNode]) {
-        _session = StateObject(wrappedValue: PracticeSession(roots: roots))
+    init(roots: [RepertoireNode], playerColor: PieceColor) {
+        _session = StateObject(wrappedValue: PracticeSession(roots: roots, playerColor: playerColor))
     }
 
     var body: some View {
@@ -137,9 +161,14 @@ struct PracticeView: View {
                 .padding(.horizontal)
                 .frame(minHeight: 44)
 
-            boardGrid
-                .aspectRatio(1, contentMode: .fit)
-                .padding(.horizontal)
+            BoardGridView(
+                board: session.game.board,
+                isSelected: { session.selectedPos == $0 },
+                isAvailable: { session.availableMoves.contains($0) },
+                onTap: { session.tap(at: $0) }
+            )
+            .aspectRatio(1, contentMode: .fit)
+            .padding(.horizontal)
 
             if session.isComplete {
                 Button("Play Again") { session.reset() }
@@ -153,36 +182,4 @@ struct PracticeView: View {
         .padding(.vertical)
         .background(Color(uiColor: .systemGroupedBackground).ignoresSafeArea())
     }
-
-    private var boardGrid: some View {
-        GeometryReader { geo in
-            let size = min(geo.size.width, geo.size.height)
-            let sq   = size / 8
-
-            VStack(spacing: 0) {
-                ForEach(0..<8, id: \.self) { row in
-                    HStack(spacing: 0) {
-                        ForEach(0..<8, id: \.self) { col in
-                            let pos = Position(row: row, col: col)
-                            SquareView(
-                                piece: session.game.board[row][col],
-                                isLight: (row + col) % 2 == 0,
-                                isSelected: session.selectedPos == pos,
-                                isAvailable: session.availableMoves.contains(pos)
-                            ) { session.tap(at: pos) }
-                            .frame(width: sq, height: sq)
-                        }
-                    }
-                }
-            }
-            .frame(width: size, height: size)
-            .border(Color.brown.opacity(0.8), width: 2)
-            .position(x: geo.size.width / 2, y: geo.size.height / 2)
-        }
-    }
-}
-
-#Preview {
-    PracticeView(roots: [])
-        .navigationTitle("London System")
 }
